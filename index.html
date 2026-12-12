@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07130f">
+<meta name="description" content="Cash Vision - نموذج تجريبي شفاف للمكافآت">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Cash Vision</title>
+<style>
+:root{--bg:#07130f;--panel:#10231b;--green:#31d18b;--muted:#9db5a9;--white:#f4fff8;--line:#244536}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#0b1b14,#050b08);color:var(--white);font-family:system-ui,Arial,sans-serif;min-height:100vh}
+header{padding:24px 20px 18px;background:radial-gradient(ellipse at 15% 0%,#1b563c 0,transparent 58%)}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#46efa3,#118653);display:grid;place-items:center;color:#062216;font-weight:900;font-size:22px}
+h1{font-size:21px;margin:0}header p{color:var(--muted);margin:5px 0 0;font-size:13px}
+main{padding:0 16px 100px;max-width:560px;margin:auto}.balance{background:linear-gradient(130deg,#174b34,#10271d 70%);border:1px solid #2a6849;border-radius:22px;padding:20px;margin:12px 0 18px}
+.label{color:#b9d9c8;font-size:13px}.amount{font-size:32px;font-weight:800;margin:8px 0 3px;direction:ltr;text-align:right}.note{font-size:11px;color:#b4cabc}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px 15px}.card{min-height:128px}.icon{font-size:24px;margin-bottom:10px}.card h3{font-size:15px;margin:0 0 6px}.card p,.small{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+.notice{border:1px solid #66552a;background:#282313;color:#f2dfaa;padding:13px;border-radius:14px;font-size:12px;line-height:1.7;margin-top:17px}
+.panel{display:none;margin-top:14px}.panel h2{font-size:17px;margin:0 0 12px}.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#08150ff2;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px 5px calc(10px + env(safe-area-inset-bottom));backdrop-filter:blur(12px)}
+nav button{background:none;border:0;color:var(--muted);font-size:11px;padding:5px;min-width:60px}nav button span{display:block;font-size:19px;margin-bottom:3px}nav button.active{color:var(--green)}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">CV</div><div><h1>Cash Vision</h1><p>شاهد العروض، وتابع مكافآتك بشفافية</p></div></div></header>
+<main>
+ <div id="home">
+  <div class="balance"><div class="label">رصيدك التجريبي</div><div class="amount">0.00 <span style="font-size:14px">USD</span></div><div class="note">رصيد تجريبي للعرض فقط — لا يمثل أموالاً حقيقية.</div></div>
+  <div class="grid">
+   <div class="card"><div class="icon">📺</div><h3>العروض والإعلانات</h3><p>ستظهر العروض المعتمدة بعد موافقة شبكة مسموح بها.</p></div>
+   <div class="card"><div class="icon">🎁</div><h3>المكافآت</h3><p>تُعرض المكافآت المؤكدة فقط.</p></div>
+   <div class="card"><div class="icon">💳</div><h3>السحب</h3><p>طلبات السحب غير مفعّلة في النسخة التجريبية.</p></div>
+   <div class="card"><div class="icon">🛡️</div><h3>الأمان</h3><p>لا مشاهدات آلية ولا أرباح قبل تأكيد الشبكة.</p></div>
+  </div>
+  <div class="notice">هذه نسخة تجريبية محلية. لا توجد إعلانات حقيقية أو أرباح أو عمليات سحب. لن نضيفها إلا بعد موافقة الشبكة ودعم العراق والتحقق من المكافآت من خادمها.</div>
+ </div>
+ <div id="offers" class="panel"><h2>📺 العروض</h2><p class="small">لا توجد عروض متاحة حالياً. سنعرضها بعد موافقة مزوّد الخدمة على التطبيق والمستخدمين في العراق.</p></div>
+ <div id="rewards" class="panel"><h2>🎁 سجل المكافآت</h2><div class="row"><span>الرصيد التجريبي</span><b>0.00 USD</b></div><p class="small">لا تُسجّل مكافأة إلا بعد تأكيد موثوق من خادم شبكة العروض.</p></div>
+ <div id="wallet" class="panel"><h2>💳 المحفظة والسحب</h2><p class="small">السحب معطّل حتى التحقق من وسيلة الدفع والحد الأدنى والرسوم وتوفرها في العراق.</p></div>
+ <div id="account" class="panel"><h2>👤 الحساب</h2><div class="row"><span>التطبيق</span><b>Cash Vision</b></div><div class="row"><span>الإصدار</span><b>0.2 تجريبي</b></div><div class="row"><span>حالة الإعلانات</span><b style="color:#f2dfaa">غير مربوط</b></div></div>
+</main>
+<nav>
+<button class="active" data-page="home"><span>⌂</span>الرئيسية</button><button data-page="offers"><span>▶</span>العروض</button><button data-page="rewards"><span>🎁</span>المكافآت</button><button data-page="wallet"><span>▣</span>السحب</button><button data-page="account"><span>☻</span>حسابي</button>
+</nav>
+<script>
+const buttons=[...document.querySelectorAll('nav button')];
+function showPage(id){document.querySelectorAll('main>div').forEach(p=>p.style.display='none');document.getElementById(id).style.display='block';buttons.forEach(x=>x.classList.toggle('active',x.dataset.page===id));}
+buttons.forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+if('serviceWorker' in navigator && location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body></html>

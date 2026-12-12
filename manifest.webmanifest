@@ -1,0 +1,19 @@
+{
+  "name": "Cash Vision",
+  "short_name": "Cash Vision",
+  "description": "نموذج تجريبي شفاف للمكافآت",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07130f",
+  "theme_color": "#07130f",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
